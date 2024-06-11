@@ -25,7 +25,7 @@
 |HTTP 메소드|URI|설명|인증여부|기타|
 |--|--|--|--|--|
 |GET|/articles/{articleId}/problems|[문제 전체 조회](./문제_전체_조회)|X||
-|GET|/problems/{problemId}|[문제 단건 제출(정답확인)](./문제_개별_조회))|X||
+|GET|/problems/{problemId}|[문제 개별 조회(정답확인)](./문제_개별_조회))|X||
 |POST|/problems/{problemId}|[문제 단건 제출(정답확인)](./문제_단건_제출(정답확인))|X||
 
 # Admin -> 비공개 전환 필요
