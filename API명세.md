@@ -11,9 +11,9 @@
 |HTTP 메소드|URI|설명|인증여부|기타|
 |--|--|--|--|--|
 |POST|/workbooks/{workbookId}/subs|[학습지구독](./학습지구독)|X||
-|DELETE|/workbooks/{workbookId}/subs|[학습지 구독 취소](./학습지_구독_취소)|X||
+|POST|/workbooks/{workbookId}/unsubs|[학습지 구독 취소](./학습지_구독_취소)|X||
 |POST|/writers/{writerId}/subs|[작가 구독](./작가_구독)|X||
-|DELETE|/writers/{writerId}/subs|[작가 구독 취소](./작가_구독_취소)|X||
+|POST|/writers/{writerId}/unsubs|[작가 구독 취소](./작가_구독_취소)|X||
 
 ## 학습지, 아티클 관련
 |HTTP 메소드|URI|설명|인증여부|기타|
