@@ -29,6 +29,6 @@
 |--|--|--|--|--|
 |GET|/problems/{problemId}|[문제 개별 조회](./문제_개별_조회)|X||
 |POST|/problems/{problemId}|[문제 단건 제출(정답확인)](./문제_단건_제출(정답확인))|X||
-|GET|/problems/unsubmitted|[문제 개별 조회](./밀린_문제_ID_조회)|O||
+|GET|/problems/unsubmitted|[밀린 문제 ID 목록 조회](./밀린_문제_ID_조회)|O||
 
 # Admin -> 비공개 전환 필요
